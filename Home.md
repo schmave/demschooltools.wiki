@@ -35,7 +35,6 @@ DemSchoolTools is a database that excels at managing Judicial Committee records 
 * People can be combined into flexible family groups
 * Checklists are available to keep track of tasks (useful for tracking admissions inquiries, donation thank-yous, and enrollment)
 * "Tags" are used to combine people into groups. People can have as many tags as you'd like.
-* Integration with MailChimp -- keep your MailChimp lists up to date whenever someone's email address or group membership changes.
 * Can track monetary and in-kind donations
 
 ## Attendance tracking feature list ##
