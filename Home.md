@@ -36,6 +36,8 @@ DemSchoolTools is a database that excels at managing Judicial Committee records 
 * Checklists are available to keep track of tasks (useful for tracking admissions inquiries, donation thank-yous, and enrollment)
 * "Tags" are used to combine people into groups. People can have as many tags as you'd like.
 * Can track monetary and in-kind donations
+* You can add "comments" to people to record significant conversations you have had or make other notes.
+* Email notifications for comments and tags.
 
 ## Attendance tracking feature list ##
 
