@@ -13,6 +13,10 @@ All current students and staff are shown at the bottom of the page. To record at
 
 The arrival and departure times should be entered in the format "HH:MM AM/PM", for example "8:21 AM". You can type that format in directly, or use a shortcut, which is to either just enter the hour, such as "8", or enter the time without the hour/minute separator and without the am/pm indicator, for example "317". When you press the Tab key (or click outside of the box) to leave the field and go to the next one, the time will get formatted properly ("8" will change to "8:00 AM"; "317" will change to "3:17 PM"). 
 
+Once you get used to your numeric keypad and the handwriting of the students in your school, entering attendance data using the system described above should take 5-10 seconds per student. If you don't have a numeric keypad, get one!
+
+![](http://evanmallory.com/dst_docs/numpad.jpg)
+
 ### Importing from Custodia ###
 
 If your school uses Custodia to track attendance, you can import arrival and departure times from it. To do so, first follow the first two paragraphs of instructions in the "Editing" section above, and then click the "Import from Custodia" button at the top of the page. 
