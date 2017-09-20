@@ -37,16 +37,15 @@ Your state may require you to count certain absences differently, such as ones w
 
 # "Custodia" system
 
-### Students ###
+## Students ###
 
 A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools as described in the [[Overview|Attendance-tracking#overview]] section of this page. Some aspects of a person can be edited within Custodia, however:
 
-* "Teachers" are shown in bold on the front page, and attendance is tracked
-* Start date is the date after which the Student's attendance is tracked
-* Required minutes is how many minutes the student must accumulate in a day
-  without the day counting as "short"
+* Whether or not the person is a teacher. Teachers' names are shown in bold on the front page.
+* The person's start date--the date after which the Student's attendance is tracked
+* The person's required minutes--how many minutes the student must accumulate in a day without the day counting as "short"
 
-### Student Page ###
+## Student Page ###
 
 Clicking a Student's name will take you to their Student Page. 
 
@@ -56,7 +55,7 @@ and Delete attendance records for that day. Only days where a Student has
 already Signed In are allowed to be modified to prevent accidental modification
 of days like weekends or holidays.
 
-### Reports ###
+## Reports ###
 
 The Reports page allows you to see Students in a Class filtered by a date range.
 The date range is called a Period. Each Period is saved after creation, and can
