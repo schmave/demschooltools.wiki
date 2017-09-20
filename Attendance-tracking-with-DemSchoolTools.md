@@ -1,9 +1,7 @@
-# Attendance tracking with DemSchoolTools #
-
 ## Overview ##
 DemSchoolTools has two separate attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system.
 
-## Attendance ##
+# "Attendance" system
 
 ### Editing ###
 
@@ -29,4 +27,88 @@ If a person has signed in and out more than once on the same day, the import sig
 
 Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
 
-## Custodia ##
+# "Custodia" system
+
+
+### Students ###
+
+* "Teachers" are shown in bold on the front page, and attendance is tracked
+* Start date is the date after which the Student's attendance is tracked
+* Required minutes is how many minutes the student must accumulate in a day
+  without the day counting as "short"
+
+### Student Page ###
+
+Clicking a Student's name will take you to their Student Page. 
+
+From here you can see all the attendance for the Student for the current Period
+and Class. Clicking a date on the calendar will allow you to Override, Excuse,
+and Delete attendance records for that day. Only days where a Student has
+already Signed In are allowed to be modified to prevent accidental modification
+of days like weekends or holidays.
+
+### Reports ###
+
+The Reports page allows you to see Students in a Class filtered by a date range.
+The date range is called a Period. Each Period is saved after creation, and can
+be selected again from the drop down menu on the Reports page.
+
+Periods do no affect the student's attendance or the Sign-In Page, only the date
+range shown on the Reports page.
+
+## Types of days
+
+A Student's attendance can be granted in several ways:
+
+### School Days
+
+School Days are only counted on any day that a Student in the Active Class has
+Signed In. This prevents the need to define a complicated holiday calendar and
+concepts like snow days and holidays. If no Student Signs In, the day isn't a
+"School Day".
+
+### Attended 
+
+By default, a Student must Sign In and Sign Out with a range of 300 to 330
+minutes a day. This is useful for schools where the Student can come and go
+throughout the day.
+
+### Unexcused
+
+A Student who does not Sign In for a School Day is marked as "Unexcused" for the
+day.
+
+### Short
+
+A Student who does not Sign Out or Signs Out early is marked "Short" for the
+day.
+
+This is useful for the administrator who wishes to see which Students are
+leaving early and not meeting the state requirement for hours in school.
+
+### Excused Absence
+
+Clicking "Excuse" on a Student Page for a day will grant them an "Excused
+Absence".
+
+This is used to track how many times the parent has called out the Student for
+an excused absence.
+
+### Overrides
+
+A Student who did attend for the day but forgot to Sign In or Out can be granted
+an override (and valid) attendance by clicking "Override" on their Student Page
+for the correct day. The count of this will be shown in the "Gave Attendance"
+column and added to the "Attended" column. 
+
+This is tracked separately so the administrator can see who might need training
+on how to correctly use the Sign-In Page.
+
+### Absent 
+
+A Student who is known to be "not coming in" can be marked Absent, so other
+students can see their friend isn't in today. Just click the Student's name, and
+then click "Absent". This only affects what column they are shown in on the
+Sign-In Page, and doesn't affect their Attendance. If the Student does not come
+in, they will show "Unexcused" like normal, and if they do come in then the
+Absent flag is removed.
