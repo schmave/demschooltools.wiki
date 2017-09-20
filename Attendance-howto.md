@@ -1,13 +1,32 @@
-## Attendance tracking documentation ##
+# Attendance tracking with DemSchoolTools #
+
+## Overview ##
+DemSchoolTools has two separate attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system.
+
+## Attendance ##
 
 ### Editing ###
 
 To edit attendance data for a week, click in the text field in the Attendance navigation bar and select a day in the week that you would like to edit. The week (Monday-Friday) will be shown. Click "edit" next to the heading in order to edit. 
 
-All current students and staff are shown at the bottom of the page. To record attendance data for them, click "Add them all". If you don't want to record attendance data for a person for this week, you can click the "X" next to their name and they will be removed. However, you probably should either remove them from the "Current Student" or "Staff" tag or enter some absence information for them instead of not recording anything.
+All current students and staff are shown at the bottom of the page. To record attendance data for them, click "Add them all". If you don't want to record attendance data for a person for this week, you can click the "X" next to their name and they will be removed.
 
 The arrival and departure times should be entered in the format "HH:MM AM/PM", for example "8:21 AM". You can type that format in directly, or use a shortcut, which is to either just enter the hour, such as "8", or enter the time without the hour/minute separator and without the am/pm indicator, for example "317". When you press the Tab key (or click outside of the box) to leave the field and go to the next one, the time will get formatted properly ("8" will change to "8:00 AM"; "317" will change to "3:17 PM"). 
+
+### Importing from Custodia ###
+
+If your school uses Custodia to track attendance, you can import arrival and departure times from it. To do so, first follow the first two paragraphs of instructions in the "Editing" section above, and then click the "Import from Custodia" button at the top of the page. 
+
+For any day that is currently empty, DemSchoolTools will retrieve the sign-in information from Custodia (if there is any) and fill in the blanks. Say you have already entered data for a student, like this:
+
+![](http://evanmallory.com/dst_docs/attendance-pre-import.png)
+
+In this case, Monday and Tuesday's sign-in and sign-out times for Schmavey Mallroy will not be modified by the import, but there if is a sign-in and sign-out time in Custodia for Schmavey for Wednesday, that will fill in the blanks for Wednesday. Importing from Custodia will not overwrite any data in the Attendance system.
+
+If a person has signed in and out more than once on the same day, the import sign-in time will be their first sign-in for the day, and the imported sign-out will be their last sign-out of the day.
 
 ### Absence codes ###
 
 Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
+
+## Custodia ##
