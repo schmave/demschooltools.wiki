@@ -1,5 +1,5 @@
 ## Overview ##
-DemSchoolTools has two separate attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system.
+DemSchoolTools has two attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system.
 
 People from DemSchoolTools show up in Attendance or Custodia if they are tagged with a tag that has the setting "Include tag members in JC & Attendance". By default, this means that people tagged "Staff" or "Current Student" show up in the attendance systems. To change someone's name in the attendance systems, change it in the People section of DemSchoolTools.
 
