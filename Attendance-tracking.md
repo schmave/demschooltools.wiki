@@ -39,6 +39,14 @@ If you want to use Excel or another spreadsheet program to analyze your attendan
 
 # "Custodia" system
 
+## Setup
+
+To use Custodia, navigate to DemSchoolTools settings and check the box that says "Enable the Custodia tab". While you are there, enter a password that will be needed to log in to the student sign-in dashboard and click "Save Attendance settings". Make note of the case-sensitive username listed above the password entry field.
+
+Then go to the Custodia tab, click on "Reports" in the navbar, and then the "New Period" button to create a period that covers the entire school year. Click on "Students" and verify that all of your currently active students and staff are visible.
+
+When you set up a computer for students to use to sign in, you will not access Custodia through DemSchoolTools. Only admins will use Custodia through the tab within DemSchoolTools. For students, visit [https://custodia.demschooltools.com/](https://custodia.demschooltools.com) and log in with the username and password that you set on the DemSchoolTools settings page.
+
 ## Students ###
 
 A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools as described in the [[Overview|Attendance-tracking#overview]] section of this page. Some aspects of a person can be edited within Custodia, however:
