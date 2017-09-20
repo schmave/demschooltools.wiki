@@ -39,7 +39,7 @@ Your state may require you to count certain absences differently, such as ones w
 
 ### Students ###
 
-A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools as described in the [[Overview|Attendance-tracking-with-DemSchoolTools#overview]] section of this page. Some aspects of a person can be edited within Custodia, however:
+A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools as described in the [[Overview|Attendance-tracking#overview]] section of this page. Some aspects of a person can be edited within Custodia, however:
 
 * "Teachers" are shown in bold on the front page, and attendance is tracked
 * Start date is the date after which the Student's attendance is tracked
