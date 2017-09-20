@@ -33,7 +33,9 @@ If a person has signed in and out more than once on the same day, the import sig
 
 Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
 
+### Exporting data
 
+If you want to use Excel or another spreadsheet program to analyze your attendance data, you can download one year's worth of attendance data by clicking the download link on the "Attendance Summary" page. The download contains multiple files with slightly different formats so that you can pick the one that works best for you.
 
 # "Custodia" system
 
