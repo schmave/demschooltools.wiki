@@ -117,6 +117,6 @@ on how to correctly use the Sign-In Page.
 A Student who is known to be "not coming in" can be marked Absent, so other
 students can see their friend isn't in today. Just click the Student's name, and
 then click "Absent". This only affects what column they are shown in on the
-Sign-In Page, and doesn't affect their Attendance. If the Student does not come
+Sign-In Page, and doesn't affect their attendance. If the Student does not come
 in, they will show "Unexcused" like normal, and if they do come in then the
 Absent flag is removed.
