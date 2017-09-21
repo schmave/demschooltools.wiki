@@ -17,6 +17,10 @@ Once you get used to your numeric keypad and the handwriting of the students in 
 
 ![](http://evanmallory.com/dst_docs/numpad.jpg)
 
+### Absence codes ###
+
+Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
+
 ### Importing from Custodia ###
 
 If your school uses Custodia to track attendance, you can import arrival and departure times from it. To do so, first follow the first two paragraphs of instructions in the "Editing" section above, and then click the "Import from Custodia" button at the top of the page. 
@@ -28,10 +32,6 @@ For any day that is currently empty, DemSchoolTools will retrieve the sign-in in
 In this case, Monday and Tuesday's sign-in and sign-out times for Schmavey Mallroy will not be modified by the import, but there if is a sign-in and sign-out time in Custodia for Schmavey for Wednesday, that will fill in the blanks for Wednesday. Importing from Custodia will not overwrite any data in the Attendance system.
 
 If a person has signed in and out more than once on the same day, the import sign-in time will be their first sign-in for the day, and the imported sign-out will be their last sign-out of the day.
-
-### Absence codes ###
-
-Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
 
 ### Exporting data
 
