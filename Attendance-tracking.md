@@ -17,7 +17,7 @@ Once you get used to your numeric keypad and the handwriting of the students in 
 
 ![](http://evanmallory.com/dst_docs/numpad.jpg)
 
-![](http://evanmallory.com/cartman.png)
+![](http://www.bypeople.com/wp-content/uploads/2016/03/airbnb-flat-404-page.jpg)
 
 
 ### Absence codes ###
