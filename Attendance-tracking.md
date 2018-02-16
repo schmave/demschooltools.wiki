@@ -15,6 +15,7 @@ The arrival and departure times should be entered in the format "HH:MM AM/PM", f
 
 Once you get used to your numeric keypad and the handwriting of the students in your school, entering attendance data using the system described above can take as little as 5-10 seconds per student. If you don't have a numeric keypad, get one!
 
+![](http://evanmallory.com/cartman.png)
 ![](http://evanmallory.com/dst_docs/numpad.jpg)
 
 ### Absence codes ###
