@@ -17,6 +17,9 @@ Once you get used to your numeric keypad and the handwriting of the students in 
 
 ![](http://evanmallory.com/dst_docs/numpad.jpg)
 
+![](http://evanmallory.com/dst_docs/cartman.png)
+
+
 ### Absence codes ###
 
 Your state may require you to count certain absences differently, such as ones where a doctor's note was given, or ones that the school excused. You can create custom codes that meet your needs by clicking on the "Absence codes" item in the attendance navigation menu. I like to create one-letter codes, for example "f" standing for "Family-excused absence". When you enter the code as someone's arrival time, the departure time box will be hidden and will be replaced by the color that you selected for that code. The different types of absences are reported separately on the attendance home page.
