@@ -1,5 +1,5 @@
 ## Overview ##
-DemSchoolTools has two attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system.
+DemSchoolTools has two attendance tracking systems. "Attendance" (the original system) allows you to manually enter students' arrival and departure times and label days that a student was absent with absence reasons. "Custodia" (new as of Fall 2017) lets students and staff sign in and out using a web interface, so there is no manual entry of arrival and departure times. Arrival and departure times can be imported from Custodia into the Attendance system. 
 
 People from DemSchoolTools show up in Attendance or Custodia if they are tagged with a tag that has the setting "Include tag members in JC & Attendance". By default, this means that people tagged "Staff" or "Current Student" show up in the attendance systems. To change someone's name in the attendance systems, change it in the People section of DemSchoolTools.
 
@@ -23,13 +23,7 @@ Your state may require you to count certain absences differently, such as ones w
 
 ### Importing from Custodia ###
 
-If your school uses Custodia to track attendance, you can import arrival and departure times from it. To do so, first follow the first two paragraphs of instructions in the "Editing" section above, and then click the "Import from Custodia" button at the top of the page. 
-
-For any day that is currently empty, DemSchoolTools will retrieve the sign-in information from Custodia (if there is any) and fill in the blanks. Say you have already entered data for a student, like this:
-
-![](http://evanmallory.com/dst_docs/attendance-pre-import.png)
-
-In this case, Monday and Tuesday's sign-in and sign-out times for Schmavey Mallroy will not be modified by the import, but there if is a sign-in and sign-out time in Custodia for Schmavey for Wednesday, that will fill in the blanks for Wednesday. Importing from Custodia will not overwrite any data in the Attendance system.
+If your school uses Custodia to track attendance, all swipe information will automatically be recorded in the Attendance tab as well. 
 
 If a person has signed in and out more than once on the same day, the import sign-in time will be their first sign-in for the day, and the imported sign-out will be their last sign-out of the day.
 
@@ -41,17 +35,14 @@ If you want to use Excel or another spreadsheet program to analyze your attendan
 
 ## Setup
 
-To use Custodia, navigate to DemSchoolTools settings and check the box that says "Enable the Custodia tab". While you are there, enter a password that will be needed to log in to the student sign-in dashboard and click "Save Attendance settings". Make note of the case-sensitive username listed above the password entry field.
+To use Custodia, navigate to DemSchoolTools settings and check the box that says "Enable the Custodia tab". While you are there, enter a password that will be needed to log in to the student sign-in dashboard and click "Save Attendance settings". Make note of the username listed above the password entry field.
 
-Then go to the Custodia tab, click on "Reports" in the navbar, and then the "New Period" button to create a period that covers the entire school year. Click on "Students" and verify that all of your currently active students and staff are visible.
-
-When you set up a computer for students to use to sign in, you will not access Custodia through DemSchoolTools. Only admins will use Custodia through the tab within DemSchoolTools. For students, visit [https://custodia.demschooltools.com/](https://custodia.demschooltools.com) and log in with the username and password that you set on the DemSchoolTools settings page.
+When you set up a computer for students to use to sign in, you will not access Custodia through DemSchoolTools. Only admins will use Custodia through the tab within DemSchoolTools. For students, visit https://<your-school>.demschooltools.com/custodia and log in with the username and password that you set on the DemSchoolTools settings page.
 
 ## Students ###
 
 A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools as described in the [[Overview|Attendance-tracking#overview]] section of this page. Some aspects of a person can be edited within Custodia, however:
 
-* Whether or not the person is a teacher. Teachers' names are shown in bold on the front page.
 * The person's start date--the date after which the Student's attendance is tracked
 * The person's required minutes--how many minutes the student must accumulate in a day without the day counting as "short"
 
@@ -59,10 +50,8 @@ A person's name is set by DemSchoolTools. To add new people, use DemSchoolTools 
 
 Clicking a Student's name will take you to their Student Page. 
 
-From here you can see all the attendance for the Student for the current Period
-and Class. Clicking a date on the calendar will allow you to Override, Excuse,
-and Delete attendance records for that day. Only days where a Student has
-already Signed In are allowed to be modified to prevent accidental modification
+From here you can see all the attendance for the Student for the current period. Clicking a date on the calendar will allow you to override, excuse, and delete attendance records for that day. Only days where a Student has
+already signed in are allowed to be modified to prevent accidental modification
 of days like weekends or holidays.
 
 ## Reports ###
@@ -71,8 +60,8 @@ The Reports page allows you to see Students in a Class filtered by a date range.
 The date range is called a Period. Each Period is saved after creation, and can
 be selected again from the drop down menu on the Reports page.
 
-Periods do no affect the student's attendance or the Sign-In Page, only the date
-range shown on the Reports page.
+Periods do no affect the student's attendance or the sign-in page, only the date
+range shown on the reports page.
 
 ## Types of days
 
